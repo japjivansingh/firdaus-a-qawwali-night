@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>16. Baajubandh — Qawwali Night</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    body {
+      --wallpaper-url: url('../assets/wallpaper.jpg');
+    }
+  </style>
+</head>
+<body>
+  <nav class="top-nav" aria-label="Kalaam navigation">
+    <div class="nav-links">
+      <a class="nav-link" href="15-main-tainu-yaad-aawanga.html">← Previous</a>
+      <span class="nav-dot" aria-hidden="true">✦</span>
+      <a class="nav-link" href="../index.html#setlist">All Kalaams</a>
+      <span class="nav-dot" aria-hidden="true">✦</span>
+      <a class="nav-link" href="17-chaudvi-ki-raat.html">Next →</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="song-hero">
+      <p class="song-kicker">Kalaam 15 of 18</p>
+      <h1 class="song-page-title">Baajubandh</h1>
+      <div class="hero-ornament" aria-hidden="true">✦ ❖ ✦</div>
+      <p class="color-key">
+        <span class="key-roman">Romanized</span>
+        <span class="key-sep">·</span>
+        <span class="key-dev">देवनागरी</span>
+        <span class="key-sep">·</span>
+        <span class="key-meaning">English Meaning</span>
+      </p>
+    </header>
+
+    <div class="kalaam-note-box gist-box reveal-item">
+      <h2 class="note-box-heading">Gist of the Kalaam</h2>
+      <p class="note-box-text">
+        Delicate and intimate, this classic Hindustani thumri captures the breathless thrill of love’s enchantment. 
+        As the beloved’s armlet slips loose repeatedly, the speaker playfully blames a magic spell against which even the physician has no cure.
+      </p>
+    </div>
+
+    <section class="lyrics-flow" aria-label="Lyrics">
+      <div class="couplet reveal-item">
+        <p class="line-roman">Baajubandh khul khul jaaye</p>
+        <p class="line-devanagari">बाजूबंद खुल खुल जाए</p>
+        <p class="line-meaning">My armlet keeps coming undone again and again</p>
+      </div>
+      <div class="couplet reveal-item">
+        <p class="line-roman">Jaadu ki pudiya, pal pal maari</p>
+        <p class="line-devanagari">जादू की पुड़िया, पल पल मारी</p>
+        <p class="line-meaning">A little packet of magic has struck me every moment</p>
+      </div>
+      <div class="couplet reveal-item">
+        <p class="line-roman">Kaa kare baid bechaara</p>
+        <p class="line-devanagari">का करे बैद बेचारा</p>
+        <p class="line-meaning">What can now the poor physician possibly do?</p>
+      </div>
+    </section>
+
+    <div class="kalaam-note-box author-box reveal-item">
+      <h2 class="note-box-heading">About the Poet</h2>
+      <p class="note-box-text">
+        Originating in 19th-century courtly traditions of Awadh and Banaras, this classic bol-banao thumri in Raga Bhairavi belongs to Hindustani semi-classical heritage. 
+        Kept alive by Ustad Bade Ghulam Ali Khan and Girija Devi, it invites boundless improvisation.
+      </p>
+    </div>
+
+    <nav class="bottom-nav" aria-label="More kalaams">
+      <div class="nav-links">
+        <a class="nav-link" href="15-main-tainu-yaad-aawanga.html">← 14. Main tainu yaad aawanga</a>
+        <span class="nav-dot" aria-hidden="true">❖</span>
+        <a class="nav-link" href="../index.html#setlist">Return to Repertoire</a>
+        <span class="nav-dot" aria-hidden="true">❖</span>
+        <a class="nav-link" href="17-chaudvi-ki-raat.html">16. Chaudvi ki raat →</a>
+      </div>
+    </nav>
+
+    <footer class="site-footer">
+      — VITC Dramatics Club · Qawwali Night —
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const items = document.querySelectorAll('.reveal-item');
+      if ('IntersectionObserver' in window && !prefersReduced) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08, rootMargin: '0px 0px -20px 0px' }
+        );
+        items.forEach((el) => observer.observe(el));
+      } else {
+        items.forEach((el) => el.classList.add('is-visible'));
+      }
+    })();
+  </script>
+</body>
+</html>
