@@ -276,6 +276,32 @@ body > * {
   border-bottom-color: var(--text-devanagari);
 }
 
+/* Highlighted Interactive Prompt */
+.tap-hint {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  margin: 0 auto 2.2rem;
+  padding: 0.55rem 1.35rem;
+  background: rgba(236, 192, 120, 0.1);
+  border: 1px solid rgba(236, 192, 120, 0.38);
+  border-radius: 999px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+  font-family: var(--font-serif);
+  font-style: normal;
+  font-size: clamp(1.02rem, 2vw, 1.15rem);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--text-devanagari);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.85);
+}
+
+.tap-hint-icon {
+  font-size: 0.78rem;
+  color: var(--accent-poster);
+}
+
 /* Continuous Centered Song List (Zero Boxes) */
 .song-stream {
   list-style: none;
